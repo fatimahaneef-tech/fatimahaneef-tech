@@ -14,15 +14,12 @@
 
 ### 🧩 About Me
 
-I'm a computer science student building my path into **DevOps and Cloud Engineering** through hands-on projects, infrastructure labs, and real-world troubleshooting.
-
-I learn by **building systems, breaking them, debugging them, and understanding why they work** — not just by watching tutorials.
-
-My current focus is on:
+DevOps and Cloud Engineering professional with hands-on experience across Linux, Docker, Kubernetes, AWS, Terraform, and CI/CD. My work centers on building reliable infrastructure, automating workflows, and solving real-world systems and deployment challenges.
+My current Skills are:
 
 - 🐧 Linux administration and troubleshooting
 - 🐳 Docker and containerization
-- ☸️ Kubernetes and CKA preparation
+- ☸️ Kubernetes 
 - ☁️ AWS cloud infrastructure
 - 🏗️ Terraform and Infrastructure as Code
 - 🔄 Git and GitHub Actions
@@ -74,7 +71,7 @@ CI/CD
 Cloud Deployment
 ```
 
-#### ☸️ Kubernetes Labs
+#### ☸️ Kubernetes 
 
 Hands-on Kubernetes work including:
 
@@ -91,9 +88,9 @@ Hands-on Kubernetes work including:
 - Gateway API
 - Helm deployments
 
-#### 🐧 Linux / SRE Labs
+#### 🐧 Linux 
 
-Building practical Linux troubleshooting scenarios involving:
+Linux troubleshooting scenarios involving:
 
 - Disk space issues
 - Runaway processes
@@ -108,7 +105,7 @@ Building practical Linux troubleshooting scenarios involving:
 
 ### 🏗️ Infrastructure as Code
 
-Currently working with **Terraform** to understand how cloud infrastructure can be created and managed as code.
+
 
 Example workflow:
 
@@ -128,7 +125,7 @@ Application
 
 ### 🔄 CI/CD
 
-Working with **GitHub Actions** to automate development workflows.
+**GitHub Actions** to automate development workflows.
 
 Current focus:
 
@@ -183,7 +180,7 @@ Running Application
 
 ### 🧠 My Engineering Approach
 
-> **Don't just memorize the command. Understand the system behind it.**
+
 
 When something breaks, I want to understand:
 
@@ -205,7 +202,7 @@ This troubleshooting mindset is becoming the foundation of my DevOps journey.
 
 ---
 
-### 📚 Currently Learning
+### 📚 Currently Working On:
 
 - Kubernetes / CKA
 - AWS Cloud Infrastructure
@@ -233,16 +230,8 @@ This troubleshooting mindset is becoming the foundation of my DevOps journey.
 
 ---
 
-### 🏆 Certifications & Background
 
-- 🎓 Computer Science Student
-- ☁️ AWS coursework completed
-- 🐧 Linux coursework completed
-- 🐳 Docker coursework completed
-- ☸️ Currently preparing for Kubernetes / CKA
-- 💻 Hands-on DevOps and infrastructure projects
 
----
 
 ### 📌 What You'll Find on My GitHub
 
@@ -296,6 +285,3 @@ Operations
 
 ---
 
-### ⚡ Final Note
-
-> **I don't just want to learn tools. I want to understand the systems behind them, build them, break them, and learn how to fix them.**
