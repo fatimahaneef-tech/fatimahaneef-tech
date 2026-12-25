@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="assets/banner.svg" alt="Fatima Haneef, DevOps and Cloud Engineer" width="100%">
+<img src="banner.svg" alt="Fatima Haneef, DevOps and Cloud Engineer" width="100%">
  
 <br>
  
@@ -8,7 +8,7 @@
  
 <br>
  
-<img src="assets/terminal.svg" alt="Terminal: kubectl rollout status deployment/fatima-haneef, successfully rolled out" width="100%">
+<img src="terminal.svg" alt="Terminal: kubectl rollout status deployment/fatima-haneef, successfully rolled out" width="100%">
  
 </div>
  
