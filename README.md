@@ -1,287 +1,132 @@
-<h1 align="center">Hi 👋, I'm Fatima Haneef</h1>
-
-<h3 align="center">DevOps & Cloud Engineering | Linux | Docker | Kubernetes | AWS</h3>
-
-<h3 align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&pause=800&color=00FFFF&center=true&width=750&lines=Learning+DevOps+by+Building+%26+Debugging+%E2%9A%99%EF%B8%8F;Linux+%7C+Docker+%7C+Kubernetes+%7C+AWS;Infrastructure+%7C+Automation+%7C+Troubleshooting;Turning+Real+Problems+into+Practical+Systems+%F0%9F%A7%A0" alt="Typing SVG"/>
-</h3>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,terraform,githubactions,bash,python,git,nginx&theme=dark" alt="DevOps Skills"/>
-</p>
-
----
-
-### 🧩 About Me
-
-DevOps and Cloud Engineering professional with hands-on experience across Linux, Docker, Kubernetes, AWS, Terraform, and CI/CD. My work centers on building reliable infrastructure, automating workflows, and solving real-world systems and deployment challenges.
-My current Skills are:
-
-- 🐧 Linux administration and troubleshooting
-- 🐳 Docker and containerization
-- ☸️ Kubernetes 
-- ☁️ AWS cloud infrastructure
-- 🏗️ Terraform and Infrastructure as Code
-- 🔄 Git and GitHub Actions
-- ⚙️ Bash and Python automation
-- 📊 Monitoring, logging, and observability
-- 🔧 System and application troubleshooting
-
----
-
-### 🚀 Current DevOps & Cloud Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,terraform,githubactions,git,bash,python,nginx&theme=dark" alt="DevOps Stack"/>
-</p>
-
----
-
-### ☁️ Cloud & Infrastructure
-
-- **AWS** — EC2, IAM, and cloud infrastructure fundamentals
-- **Terraform** — Infrastructure as Code
-- **Linux** — processes, permissions, services, networking, SSH, and system troubleshooting
-- **Docker** — Dockerfiles, images, containers, networks, and volumes
-- **Kubernetes** — Pods, Deployments, Services, ConfigMaps, Secrets, RBAC, Storage, HPA, DNS, and troubleshooting
-- **Helm** — Kubernetes package management
-- **GitHub Actions** — CI/CD automation
-
----
-
-### 🔧 What I'm Building
-
-I prefer practical infrastructure projects that simulate the problems engineers actually encounter.
-
-#### 🐳 Containerized Applications
-
-Building and deploying applications using:
-
+<div align="center">
+ 
+<img src="assets/banner.svg" alt="Fatima Haneef, DevOps and Cloud Engineer" width="100%">
+ 
+<br>
+ 
+[**Email**](mailto:fatimahaneef19@gmail.com) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/fatimahaneef-tech/) &nbsp;·&nbsp; [**Portfolio**](https://fatimahaneef-tech.netlify.app) &nbsp;·&nbsp; [**WhatsApp**](https://wa.me/923099053959)
+ 
+<br>
+ 
+<img src="assets/terminal.svg" alt="Terminal: kubectl rollout status deployment/fatima-haneef, successfully rolled out" width="100%">
+ 
+</div>
+ 
+<br>
+ 
+## Snapshot
+ 
+DevOps and cloud engineer with two years of hands-on production experience. I run containerized workloads on Kubernetes, ship infrastructure as code, and build the pipelines and observability that let teams release often without losing sleep. Mostly AWS, with Azure and GCP in the toolkit.
+ 
+| **2 years** | **3 clouds** | **7 apps** | **−20%** | **−60%** |
+|:---:|:---:|:---:|:---:|:---:|
+| production DevOps | AWS · Azure · GCP | migrated, zero data loss | monthly AWS spend | manual deployment effort |
+ 
+<br>
+ 
+## Stack
+ 
+| | |
+|:--|:--|
+| **Cloud** | `AWS` &nbsp;`EKS` `EC2` `VPC` `IAM` `ALB` `Route 53` `RDS` `S3` `ECR` &nbsp;·&nbsp; `Azure` `AKS` &nbsp;·&nbsp; `GCP` `GKE` |
+| **Containers & Kubernetes** | `Docker` `Kubernetes` `Helm` `Karpenter` `KEDA` `HPA` `Argo Rollouts` `Kyverno` `NetworkPolicies` |
+| **Infrastructure as Code** | `Terraform` `Ansible` `CloudFormation` |
+| **CI/CD & GitOps** | `GitHub Actions` `GitLab CI` `Jenkins` `Azure DevOps` `Argo CD` |
+| **Observability** | `Prometheus` `Grafana` `ELK` `CloudWatch` `Azure Monitor` `GCP Cloud Monitoring` `SLO monitoring` |
+| **Security** | `Trivy` `SBOM` `Cosign` `mTLS` `PKI` `IAM` `Kubernetes RBAC` `Secrets management` `Least privilege` |
+| **Languages & Systems** | `Python` `Bash` `Linux` `Nginx` `systemd` `Git` |
+| **Practices** | `Platform Engineering` `GitOps` `DevSecOps` `FinOps` `SRE` `Incident response` `Root cause analysis` `Runbooks` `Zero-downtime releases` `Canary` `Blue-green` |
+ 
+<br>
+ 
+## Experience
+ 
+**DevOps / Cloud Engineer** · CodingCops &nbsp;·&nbsp; *Apr 2026 to present*
+ 
+- Run containerized microservices on AWS EKS with EC2, ALB, Auto Scaling and RDS, built for availability and scale.
+- Provision AWS with Terraform (VPCs, subnets, IAM, security groups, load balancers) so every environment is repeatable.
+- Own CI/CD in GitHub Actions and Jenkins: build, test, push to ECR, deploy to EKS. **Cut manual deployment effort by 60%.**
+- Package applications as Helm charts, with Deployments, Services, Ingress, HPA, ConfigMaps and Secrets.
+- Built Prometheus, Grafana and CloudWatch monitoring and alerting, which shortened time to detect production incidents.
+- **Lowered monthly AWS spend by 20%** by right-sizing EC2, tuning auto scaling and removing idle resources and unattached volumes.
+- Troubleshoot CrashLoopBackOff pods, failed rollouts, and network and DNS problems. Enforce least privilege with IAM roles, RBAC and security groups.
+ 
+**Junior DevOps Engineer** · DevOps Studio PVT LTD &nbsp;·&nbsp; *Nov 2024 to Mar 2026*
+ 
+- Kept multi-cloud Linux servers on AWS, Azure and GCP available and secure through patching, tuning and log analysis.
+- Containerized legacy applications with Docker and moved them from standalone VMs to managed Kubernetes (EKS, AKS, GKE).
+- Automated provisioning with Terraform and Ansible, **reducing environment setup from hours to minutes.**
+- Built Jenkins and GitLab CI/CD pipelines from commit to tested image to deployment.
+- Ran root cause analysis on production incidents and wrote runbooks so they don't repeat.
+- Worked with developers on zero-downtime releases using rolling updates and blue-green deployments.
+- Wrote Python and Bash automation for backups, log rotation and health checks.
+ 
+**DevOps & Cloud Infrastructure Intern** · Cyberapt &nbsp;·&nbsp; *Jan 2025 to Mar 2025*
+ 
+- **Migrated 7 production full-stack applications** from shared cPanel hosting to AWS EC2 with zero data loss.
+- Hardened Nginx as a reverse proxy for every migrated application.
+- Fixed a post-migration outage by tracing Nginx error logs back to an expired image-rendering plugin, without a rollback.
+- Containerized open-source repositories to give an ML team reproducible datasets for LLM training.
+ 
+<br>
+ 
+## Selected work
+ 
+| Project | What it is | Built with |
+|:--|:--|:--|
+| [**skyforge**](https://github.com/fatimahaneef-tech/skyforge-kubernetes-production-platform) | Production-grade EKS platform: GitOps delivery, secure image supply chain (Trivy, SBOM, Cosign, Kyverno), automated canary releases, three-layer autoscaling, SLO monitoring and zero-trust networking. | `Terraform` `Argo CD` `Argo Rollouts` `HPA` `KEDA` `Karpenter` `Prometheus` `Grafana` |
+| [**certflow**](https://github.com/fatimahaneef-tech/certflow) | Internal PKI and certificate lifecycle platform: two-tier certificate authority, mTLS enforced on port 8443, and certificate expiry monitoring. | `step-ca` `Nginx` `Prometheus` `Python` |
+| [**aws-eks-gitops-platform**](https://github.com/fatimahaneef-tech/aws-eks-gitops-platform) | Production-style EKS infrastructure provisioned with Terraform and delivered through Argo CD. | `Terraform` `EKS` `Argo CD` |
+| [**aws-devops-terraform-flask-pipeline**](https://github.com/fatimahaneef-tech/aws-devops-terraform-flask-pipeline) | Flask application deployed on AWS with infrastructure managed in Terraform. | `Python` `Terraform` `AWS` |
+| [**containerized-rest-api**](https://github.com/fatimahaneef-tech/containerized-rest-api) | Task management API with health checks, input validation and persistent storage. | `Node.js` `PostgreSQL` `Docker Compose` |
+ 
+<br>
+ 
+## How I work
+ 
 ```text
-Application
-    ↓
-Dockerfile
-    ↓
-Docker Image
-    ↓
-Container
-    ↓
-CI/CD
-    ↓
-Cloud Deployment
+What failed?  →  Where?  →  Why?  →  How do I prove it?  →  Fix  →  How does it not happen again?
 ```
-
-#### ☸️ Kubernetes 
-
-Hands-on Kubernetes work including:
-
-- Application deployments
-- Services and networking
-- ConfigMaps and Secrets
-- RBAC
-- Persistent storage
-- Resource management
-- HPA
-- DNS
-- Static Pods
-- Cluster troubleshooting
-- Gateway API
-- Helm deployments
-
-#### 🐧 Linux 
-
-Linux troubleshooting scenarios involving:
-
-- Disk space issues
-- Runaway processes
-- SSH failures
-- Services and systemd
-- Logs and debugging
-- Backups
-- Bash automation
-- Incident documentation
-
----
-
-### 🏗️ Infrastructure as Code
-
-
-
-Example workflow:
-
-```text
-Terraform
-    ↓
-AWS Infrastructure
-    ↓
-EC2
-    ↓
-Docker
-    ↓
-Application
-```
-
----
-
-### 🔄 CI/CD
-
-**GitHub Actions** to automate development workflows.
-
-Current focus:
-
-```text
-Git Push
-   ↓
-GitHub
-   ↓
-GitHub Actions
-   ↓
-Build / Test
-   ↓
-Docker Image
-   ↓
-Deployment
-```
-
----
-
-### 📦 Featured Project
-
-#### Flask Todo App — DevOps Deployment Project
-
-A containerized Flask application used as a practical DevOps project.
-
-**Technologies:**
-
-- Python / Flask
-- Docker
-- GitHub Actions
-- Terraform
-- AWS EC2
-- JSON storage
-
-The project focuses on understanding the complete journey of an application:
-
-```text
-Application
-     ↓
-Docker
-     ↓
-CI/CD
-     ↓
-Terraform
-     ↓
-AWS EC2
-     ↓
-Running Application
-```
-
----
-
-### 🧠 My Engineering Approach
-
-
-
-When something breaks, I want to understand:
-
-```text
-What failed?
-     ↓
-Where did it fail?
-     ↓
-Why did it fail?
-     ↓
-How can I verify the cause?
-     ↓
-How do I fix it?
-     ↓
-How do I prevent it from happening again?
-```
-
-This troubleshooting mindset is becoming the foundation of my DevOps journey.
-
----
-
-### 📚 Currently Working On:
-
-- Kubernetes / CKA
-- AWS Cloud Infrastructure
-- Linux Administration
-- Docker & Containerization
-- Terraform
-- CI/CD
-- Kubernetes Networking
-- Monitoring & Observability
-- Infrastructure Troubleshooting
-- Bash & Python Automation
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=FatimaHaneef&show_icons=true&theme=tokyonight&hide_border=true" width="45%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=FatimaHaneef&theme=tokyonight&hide_border=true" width="45%" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FatimaHaneef&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="40%" />
-</p>
-
----
-
-
-
-
-### 📌 What You'll Find on My GitHub
-
-```text
-Infrastructure
-      │
-      ├── AWS
-      ├── Terraform
-      └── Kubernetes
-
-Automation
-      │
-      ├── Bash
-      ├── Python
-      └── GitHub Actions
-
-Containers
-      │
-      ├── Docker
-      ├── Docker Compose
-      └── Kubernetes
-
-Operations
-      │
-      ├── Linux
-      ├── Troubleshooting
-      ├── Monitoring
-      └── Incident Response
-```
-
----
-
-### 📨 Contact Me
-
-<p align="center">
-<a href="https://www.linkedin.com/in/fatimahaneef-tech/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn"/>
-</a>
-<a href="mailto:fatimahaneef19@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="Email"/>
-</a>
-</p>
-
----
-
-### 🐍 Contributions
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake"/>
-</p>
-
----
-
+ 
+- A rollback is a decision, not a diagnosis.
+- A release isn't done until the next failure would be caught by a check, an alert or a runbook.
+- The best compliment a pipeline can get is that nobody talks about it.
+ 
+<br>
+ 
+## Writing
+ 
+I write about the production lessons behind the tooling.
+ 
+- Kubernetes autoscaling: why HPA, VPA and Karpenter should each own one axis and never fight over the same signal.
+- Why a 502 during a "zero-downtime" release is rarely a Kubernetes bug, and what readiness probes have to do with it.
+ 
+[Read on LinkedIn](https://www.linkedin.com/in/fatimahaneef-tech/recent-activity/all/)
+ 
+<br>
+ 
+## Training & education
+ 
+- **CKA preparation course**, KodeKloud (Mumshad Mannambeth): cluster setup, workloads, networking, storage, security and troubleshooting.
+- **AWS DevOps: Advanced Testing & CI/CD Automation Practices**, AWS Training & Certification.
+- **AWS Cloud Practitioner Essentials**, AWS Training & Certification.
+- **BS Computer Science**, Air University, 2021 to 2025.
+ 
+<br>
+ 
+## Let's talk
+ 
+| | |
+|:--|:--|
+| **Email** | [fatimahaneef19@gmail.com](mailto:fatimahaneef19@gmail.com) |
+| **WhatsApp** | [+92 309 9053959](https://wa.me/923099053959) |
+| **LinkedIn** | [linkedin.com/in/fatimahaneef-tech](https://www.linkedin.com/in/fatimahaneef-tech/) |
+| **Portfolio** | [fatimahaneef-tech.netlify.app](https://fatimahaneef-tech.netlify.app) |
+| **Location** | Multan, Pakistan |
+ 
+<br>
+ 
+<div align="center">
+<sub>Built with Markdown and two SVGs. No pods were harmed.</sub>
+</div>
+ 
